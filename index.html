@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Producto Integrador | Minería de Datos</title>
+  <meta name="description" content="Sitio web del producto integrador de Análisis de información y minería de datos para la toma de decisiones." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <nav class="navbar">
+      <div class="brand">
+        <span class="brand-icon">DM</span>
+        <span>Data Mining Project</span>
+      </div>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <div class="nav-links">
+        <a href="#base-teorica">Base teórica</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#referencias">Referencias</a>
+      </div>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Análisis de información y minería de datos para la toma de decisiones</p>
+      <h1>Producto Integrador: análisis de eventos de seguridad mediante minería de datos</h1>
+      <p class="hero-text">
+        Sitio web académico con base teórica, diseño de almacén de datos, vista minable,
+        herramientas utilizadas, técnicas aplicadas y presentación de resultados en formato dashboard.
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#base-teorica">Ver base teórica</a>
+        <a class="btn secondary" href="#resultados">Ver resultados</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section intro-panel">
+      <div>
+        <h2>Contexto del proyecto</h2>
+        <p>
+          El proyecto se desarrolló sobre un escenario de análisis de eventos de seguridad en un entorno controlado.
+          Para proteger información sensible, no se publican datos reales ni nombres de organizaciones. El sitio presenta
+          únicamente resultados agregados, estructura del análisis y evidencias conceptuales del proceso.
+        </p>
+      </div>
+      <div class="callout">
+        <strong>Enfoque:</strong> pasar de datos operativos a conocimiento útil para apoyar la priorización,
+        clasificación y toma de decisiones dentro de un contexto de monitoreo de seguridad.
+      </div>
+    </section>
+
+    <section class="section" id="base-teorica">
+      <div class="section-heading">
+        <p class="eyebrow">Sección 1</p>
+        <h2>Base teórica</h2>
+        <p>Conceptos clave utilizados durante el desarrollo del proyecto.</p>
+      </div>
+
+      <div class="grid cards">
+        <article class="card">
+          <h3>Sociedad de la información y del conocimiento</h3>
+          <p>
+            La sociedad de la información se caracteriza por la producción, almacenamiento y transmisión constante de datos.
+            La sociedad del conocimiento va un paso más allá: convierte esos datos e información en decisiones, innovación y valor.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Inteligencia de negocios</h3>
+          <p>
+            La inteligencia de negocios integra procesos, tecnologías y análisis para convertir datos organizacionales en
+            información útil para la estrategia, operación y toma de decisiones.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>OLAP</h3>
+          <p>
+            OLAP permite analizar información desde varias dimensiones, como tiempo, categoría, ubicación o activo.
+            Facilita operaciones como resumen, detalle, filtrado y comparación de datos históricos.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Minería de datos</h3>
+          <p>
+            La minería de datos utiliza técnicas estadísticas y de aprendizaje automático para descubrir patrones,
+            relaciones y conocimiento útil en grandes conjuntos de datos.
+          </p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Proceso KDD</h3>
+        <p>
+          El proceso KDD, o descubrimiento de conocimiento en bases de datos, es una metodología que estructura el análisis
+          desde la selección de los datos hasta la interpretación de resultados. La minería de datos es una etapa dentro de este proceso.
+        </p>
+        <div class="timeline">
+          <div><span>1</span><strong>Selección</strong><p>Definir objetivos, fuentes y datos relevantes.</p></div>
+          <div><span>2</span><strong>Limpieza</strong><p>Corregir duplicados, valores faltantes e inconsistencias.</p></div>
+          <div><span>3</span><strong>Transformación</strong><p>Normalizar, codificar y preparar variables.</p></div>
+          <div><span>4</span><strong>Minería</strong><p>Aplicar algoritmos para descubrir patrones.</p></div>
+          <div><span>5</span><strong>Evaluación</strong><p>Validar si los hallazgos son útiles y confiables.</p></div>
+          <div><span>6</span><strong>Uso</strong><p>Aplicar el conocimiento en decisiones o mejoras.</p></div>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="topic-block">
+          <h3>Tareas y técnicas de minería de datos</h3>
+          <table>
+            <thead>
+              <tr><th>Tarea</th><th>Técnicas comunes</th><th>Uso</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Clasificación</td><td>Árbol de decisión, Naive Bayes, SVM</td><td>Asignar una categoría a un registro.</td></tr>
+              <tr><td>Predicción</td><td>Regresión, redes neuronales</td><td>Estimar valores futuros.</td></tr>
+              <tr><td>Categorización</td><td>K-Means, clustering jerárquico</td><td>Agrupar datos similares sin etiqueta previa.</td></tr>
+              <tr><td>Selección</td><td>PCA, selección de atributos</td><td>Reducir variables y conservar las más relevantes.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="topic-block">
+          <h3>ETL, MOLAP, Data Warehouse y Data Marts</h3>
+          <ul class="clean-list">
+            <li><strong>ETL:</strong> extrae, transforma y carga datos hacia un repositorio analítico.</li>
+            <li><strong>MOLAP:</strong> almacena datos en cubos multidimensionales para análisis rápido.</li>
+            <li><strong>Data Warehouse:</strong> repositorio central para análisis histórico y toma de decisiones.</li>
+            <li><strong>Data Mart:</strong> subconjunto del almacén enfocado a un área o necesidad específica.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split">
+        <div class="topic-block">
+          <h3>Vista minable</h3>
+          <p>
+            Una vista minable es una estructura lógica preparada para análisis y minería de datos. Integra campos de diferentes tablas,
+            reduce complejidad y deja la información lista para aplicar técnicas como clasificación, clustering o predicción.
+          </p>
+        </div>
+        <div class="topic-block">
+          <h3>Herramientas de minería de datos</h3>
+          <p>
+            Existen herramientas como KNIME, WEKA, Orange y entornos basados en Python. Para este proyecto se utilizó KNIME por su
+            flujo visual, facilidad para documentar procesos y soporte para técnicas supervisadas y no supervisadas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section results" id="resultados">
+      <div class="section-heading">
+        <p class="eyebrow">Sección 2</p>
+        <h2>Resultados del proyecto</h2>
+        <p>Resumen de la implementación, técnicas utilizadas y hallazgos obtenidos.</p>
+      </div>
+
+      <div class="result-grid">
+        <article class="result-card">
+          <h3>Almacén de datos</h3>
+          <p>
+            Se diseñó un modelo tipo estrella para analizar eventos de seguridad desde diferentes perspectivas:
+            tiempo, activo, regla, severidad, fuente, usuario/proceso e incidente.
+          </p>
+          <ul>
+            <li>Tabla principal: <code>fact_alerta</code></li>
+            <li>Dimensiones: fecha, activo, regla, severidad, red, fuente, usuario/proceso</li>
+            <li>SGBD utilizado: PostgreSQL administrado con pgAdmin</li>
+          </ul>
+        </article>
+
+        <article class="result-card">
+          <h3>Vista minable</h3>
+          <p>
+            La vista minable <code>vw_minable_alertas_deteccion</code> integró la información necesaria para análisis,
+            evitando consultar tablas por separado y dejando una superficie lista para explotación analítica.
+          </p>
+          <pre><code>SELECT *
+FROM vw_minable_alertas_deteccion;</code></pre>
+        </article>
+
+        <article class="result-card">
+          <h3>Herramientas utilizadas</h3>
+          <ul>
+            <li>PostgreSQL y pgAdmin para el almacén de datos.</li>
+            <li>KNIME para flujos de minería de datos.</li>
+            <li>CSV como formato de intercambio para evitar publicar datos sensibles.</li>
+            <li>HTML, CSS y JavaScript para presentar resultados en la web.</li>
+          </ul>
+        </article>
+
+        <article class="result-card">
+          <h3>Técnicas aplicadas</h3>
+          <ul>
+            <li><strong>Estadística descriptiva:</strong> media, mediana, mínimo, máximo y desviación estándar.</li>
+            <li><strong>K-Means:</strong> agrupación de hosts por comportamiento.</li>
+            <li><strong>Árbol de decisión:</strong> clasificación de eventos por categoría de riesgo.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section dashboard-section" id="dashboard">
+      <div class="section-heading">
+        <p class="eyebrow">Panel gerencial</p>
+        <h2>Dashboard derivado del análisis</h2>
+        <p>Resultados agregados del análisis de la vista minable. No se publican datos fuente.</p>
+      </div>
+
+      <div class="dashboard">
+        <div class="kpis">
+          <div class="kpi"><span>Registros analizados</span><strong>144</strong></div>
+          <div class="kpi"><span>Accuracy del modelo</span><strong>100%</strong></div>
+          <div class="kpi"><span>Clusters generados</span><strong>3</strong></div>
+          <div class="kpi"><span>Categorías de riesgo</span><strong>3</strong></div>
+        </div>
+
+        <div class="charts">
+          <div class="chart-card">
+            <h3>Eventos por severidad</h3>
+            <canvas id="severityChart" height="180"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3>Riesgo promedio por regla</h3>
+            <canvas id="rulesChart" height="180"></canvas>
+          </div>
+        </div>
+
+        <div class="charts">
+          <div class="chart-card">
+            <h3>Matriz de confusión</h3>
+            <div class="confusion-grid">
+              <div></div><div>Pred. Bajo</div><div>Pred. Medio</div><div>Pred. Alto</div>
+              <div>Real Bajo</div><strong>21</strong><span>0</span><span>0</span>
+              <div>Real Medio</div><span>0</span><strong>15</strong><span>0</span>
+              <div>Real Alto</div><span>0</span><span>0</span><strong>8</strong>
+            </div>
+          </div>
+          <div class="chart-card">
+            <h3>Hallazgos principales</h3>
+            <ul class="findings">
+              <li>Los eventos de riesgo alto fueron claramente diferenciables.</li>
+              <li>La severidad fue la variable principal para la clasificación.</li>
+              <li>El score de riesgo ayudó a separar casos intermedios.</li>
+              <li>El clustering permitió ubicar activos con comportamiento más riesgoso.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="chart-card full">
+          <h3>Interpretación para la toma de decisiones</h3>
+          <p>
+            Los resultados permiten priorizar eventos de mayor impacto, reducir ruido operativo y orientar la revisión hacia activos o reglas con mayor riesgo.
+            La clasificación mediante árbol de decisión mostró un desempeño perfecto en el conjunto de prueba, lo cual es consistente con un entorno controlado
+            donde la categoría de riesgo fue generada a partir de criterios definidos sobre el score de riesgo y la severidad.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="conclusion">
+      <div class="section-heading">
+        <p class="eyebrow">Cierre</p>
+        <h2>Conclusión</h2>
+      </div>
+      <div class="topic-block conclusion">
+        <p>
+          El desarrollo del producto integrador permitió aplicar el ciclo completo de análisis: definición conceptual,
+          diseño de almacén de datos, construcción de vista minable, uso de herramientas de minería y presentación de resultados.
+          La parte más importante no fue únicamente generar modelos, sino interpretar qué significan sus resultados para una operación real.
+        </p>
+        <p>
+          El análisis demostró que una vista minable bien estructurada puede convertirse en una base sólida para clasificar eventos,
+          segmentar comportamientos y apoyar decisiones. En un contexto de seguridad, este enfoque permite priorizar alertas,
+          reducir ruido operativo y convertir eventos dispersos en conocimiento aplicable.
+        </p>
+      </div>
+    </section>
+
+    <section class="section references" id="referencias">
+      <div class="section-heading">
+        <p class="eyebrow">APA 7</p>
+        <h2>Referencias</h2>
+      </div>
+      <ul class="reference-list">
+        <li>IBM. (s. f.). <em>What is business intelligence?</em> https://www.ibm.com/think/topics/business-intelligence</li>
+        <li>IBM. (s. f.). <em>What is data mining?</em> https://www.ibm.com/think/topics/data-mining</li>
+        <li>IBM. (s. f.). <em>What is ETL?</em> https://www.ibm.com/think/topics/etl</li>
+        <li>IBM. (s. f.). <em>What is a data warehouse?</em> https://www.ibm.com/think/topics/data-warehouse</li>
+        <li>KNIME AG. (s. f.). <em>KNIME Analytics Platform documentation.</em> https://docs.knime.com/latest/analytics_platform_user_guide/index.html</li>
+        <li>Microsoft. (2024). <em>Data mining.</em> Microsoft Learn. https://learn.microsoft.com/en-us/analysis-services/data-mining/data-mining-ssas</li>
+        <li>Microsoft. (2024). <em>Mining structures.</em> Microsoft Learn. https://learn.microsoft.com/en-us/analysis-services/data-mining/mining-structures-analysis-services-data-mining</li>
+        <li>Oracle. (s. f.). <em>What is OLAP?</em> https://www.oracle.com/database/what-is-olap/</li>
+        <li>Oracle. (s. f.). <em>What is a data warehouse?</em> https://www.oracle.com/database/what-is-a-data-warehouse/</li>
+        <li>Wazuh. (s. f.). <em>Wazuh documentation.</em> https://documentation.wazuh.com/current/index.html</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Producto Integrador · Análisis de información y minería de datos para la toma de decisiones</p>
+    <a href="#inicio">Volver arriba</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
